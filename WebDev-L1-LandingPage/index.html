@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest - Online Bookstore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1><i class="fa-solid fa-feather-pointed"></i> BookNest</h1>
+        <nav>
+    <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="#books"><i class="fa-solid fa-book-open"></i> Books</a>
+    <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+    <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+</nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Discover Your Next Favourite Book</h2>
+        <p>A world of stories is waiting for you.</p>
+        <a href="#books">Explore Books</a>
+    </section>
+
+    <section class="categories">
+    <h2>Browse by Category</h2>
+
+    <div class="category-container">
+        <div class="category-card">
+            <i class="fa-solid fa-book-open"></i>
+            <h3>Fiction</h3>
+        </div>
+
+        <div class="category-card">
+            <i class="fa-solid fa-brain"></i>
+            <h3>Self-Help</h3>
+        </div>
+
+        <div class="category-card">
+            <i class="fa-solid fa-coins"></i>
+            <h3>Finance</h3>
+        </div>
+    </div>
+</section>
+
+    <section id="books" class="books">
+    <h2>Featured Books</h2>
+
+    <div class="book-container">
+
+       <div class="book-card">
+    <img src="Images/psychology.jpg" alt="The Psychology of Money">
+    <h3>The Psychology of Money</h3>
+    <p>Morgan Housel</p>
+    <p>₹399</p>
+</div>
+
+<div class="book-card">
+    <img src="Images/mountain.jpg" alt="The Mountain Is You">
+    <h3>The Mountain Is You</h3>
+    <p>Brianna Wiest</p>
+    <p>₹499</p>
+</div>
+
+<div class="book-card">
+    <img src="Images/midnight.jpg" alt="The Midnight Library">
+    <h3>The Midnight Library</h3>
+    <p>Matt Haig</p>
+    <p>₹349</p>
+</div>
+
+    </div>
+</section>
+
+<section class="benefits">
+    <h2>Why Choose BookNest?</h2>
+
+    <div class="benefits-container">
+        <div class="benefit-card">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Fast Delivery</h3>
+            <p>Books at your doorstep</p>
+        </div>
+
+        <div class="benefit-card">
+            <i class="fa-solid fa-wallet"></i>
+            <h3>Affordable Prices</h3>
+            <p>Great reads at great prices</p>
+        </div>
+
+        <div class="benefit-card">
+            <i class="fa-solid fa-book-open"></i>
+            <h3>Wide Collection</h3>
+            <p>Something for every reader</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About BookNest</h2>
+    <p>BookNest is your destination for discovering inspiring stories,
+    bestselling books and timeless classics. We believe every book
+    opens a door to a new world.</p>
+</section>
+
+<section class="newsletter">
+    <i class="fa-solid fa-envelope-open-text"></i>
+    <h2>Join Our Reading Community</h2>
+    <p>Get updates on new arrivals, book recommendations
+        and exclusive offers.</p>
+
+    <form onsubmit="event.preventDefault(); alert('Thank you for your interest! This is a demo website.');">
+        <input type="email" placeholder="Enter your email address"
+            aria-label="Email address" required>
+        <button type="submit">Subscribe</button>
+    </form>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Have a question? We would love to hear from you!</p>
+   <p><i class="fa-solid fa-envelope"></i> hello@booknest.example</p>
+
+<p><i class="fa-solid fa-location-dot"></i> Chennai, India</p>
+</section>
+
+<footer>
+    <h3><i class="fa-solid fa-feather-pointed"></i> BookNest</h3>
+
+    <p>A little escape in every page.</p>
+
+    <div class="social-icons">
+    <a href="#" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="#" aria-label="Facebook">
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="#" aria-label="Twitter">
+        <i class="fa-brands fa-x-twitter"></i>
+    </a>
+
+    <a href="#contact" aria-label="Contact">
+        <i class="fa-solid fa-envelope"></i>
+    </a>
+</div>
+
+    <p>&copy; 2026 BookNest. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
